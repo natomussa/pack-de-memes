@@ -1,0 +1,41 @@
+{
+  "tema": "Bar e restaurante: um meme por função do dia a dia da casa",
+  "fundo": "#121212",
+  "slides": [
+    {"tipo": "video", "clipe": "errou", "de": 6.5, "ate": 9.9, "repetir": 2,
+     "legenda": "Garçom tentando bater o ponto do amigo mostrando a foto dele pra câmera:"},
+    {"tipo": "imagem", "img": "always.png", "legenda": "Dono descobrindo como é feito o inventário do fim do mês:",
+     "textos": [
+       {"t": "ESPERA, O ESTOQUE É CONTADO NO OLHO?", "x": 2, "y": 4, "w": 62, "tam": 36},
+       {"t": "SEMPRE FOI", "x": 70, "y": 4, "w": 28, "tam": 36}
+     ]},
+    {"tipo": "video", "clipe": "irineu", "de": 7.1, "ate": 9.7, "repetir": 2, "corte": "480:354:80:6",
+     "legenda": "Dono perguntando pro gerente onde foram parar os 14 kg de picanha. O gerente:"},
+    {"tipo": "imagem", "img": "mae.jpg", "largura": 860,
+     "textos": [
+       {"t": "DONO", "x": 62, "y": 50, "w": 34, "tam": 50},
+       {"t": "O ANIVERSÁRIO DE 30 PESSOAS NO SÁBADO", "x": 22, "y": 27, "w": 46, "tam": 32},
+       {"t": "O DJ QUE NINGUÉM CONFIRMOU", "x": 2, "y": 64, "w": 46, "tam": 38},
+       {"t": "O TÉCNICO DA CHOPEIRA QUE VEM “SEMANA QUE VEM” DESDE MARÇO", "x": 36, "y": 84, "w": 62, "tam": 32}
+     ]},
+    {"tipo": "video", "clipe": "claudia", "de": 3.9, "ate": 9.8, "corte": "iw:ih*0.88:0:ih*0.12",
+     "legenda": "Garçom pedindo pra trocar a folga de domingo pela quarta vez no mês. A escala:"},
+    {"tipo": "imagem", "img": "pombo.jpg", "largura": 1000,
+     "textos": [
+       {"t": "GERENTE", "x": 12, "y": 62, "w": 40, "tam": 56},
+       {"t": "UM JOINHA NO GRUPO", "x": 66, "y": 30, "w": 32, "tam": 44},
+       {"t": "ISSO É UM CHECKLIST DE ABERTURA?", "x": 2, "y": 86, "w": 96, "tam": 52}
+     ]},
+    {"tipo": "video", "clipe": "burro", "de": 0, "ate": 3.3, "repetir": 2, "corte": "470:360:84:0",
+     "legenda": "Ficha técnica mostrando que o drink de R$ 32 custa R$ 29 pra fazer. O dono vende assim desde 2022:"},
+    {"tipo": "imagem", "img": "uno.jpg", "largura": 900,
+     "textos": [
+       {"t": "CONTAR O ESTOQUE ANTES DE FAZER O PEDIDO", "x": 16, "y": 31, "w": 29, "tam": 28, "escuro": true},
+       {"t": "COMPRADOR", "x": 52, "y": 66, "w": 46, "tam": 52}
+     ]},
+    {"tipo": "video", "clipe": "deselegante", "de": 29.9, "ate": 32.3, "repetir": 3, "corte": "506:360:70:0",
+     "legenda": "Fornecedor chegando com a entrega às 19h30 de sexta, casa lotada:"},
+    {"tipo": "video", "clipe": "calabreso", "de": 6.86, "ate": 13.9,
+     "legenda": "Dono vendo 62 horas extras na folha de um garçom que só vem de sexta. O contador:"}
+  ]
+}
