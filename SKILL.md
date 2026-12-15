@@ -146,3 +146,10 @@ Escreva a legenda do post:
 - Vinheta do Faustão com letreiro amarelo foi reprovada como "uma merda". Cena real.
 - Busca do YouTube trouxe vídeo errado com o mesmo nome. Sempre ler a transcrição.
 - yt-dlp com erro 403: atualize o yt-dlp e tente de novo, uma vez.
+- Deepfake de gente real (ex.: Silvio Santos com marca @deep_synth) apareceu na busca. Olhe a
+  tira de quadros procurando marca de IA e descarte.
+- Confira a origem do meme antes de usar. "Já acabou, Jéssica?" é briga de rua entre meninas e
+  "Nunca nem vi" vem de reportagem de agressão à mulher: ambos vetados. Político (ex.: "Glória a
+  Deuxxx", do Cabo Daciolo) também fica fora.
+- Baixar vários clipes num loop do zsh com `set -- $a` não separa nome e id (zsh não divide
+  variável sem aspas) e o `baixar` falha com `KeyError: 'streams'`. Rode um `baixar` por linha.
